@@ -7,12 +7,12 @@
 ## 2 - Concept
 
 * ### [2.1 - The data](https://github.com/CountNick/frontend-data/wiki/2.1-The-data)
-* ### [2.2 - Ideation](https://github.com/CountNick/functional-programming/wiki/2.2-Ideation)
-* ### [2.3 - Concept](https://github.com/CountNick/functional-programming/wiki/2.3-Concept)
+* ### [2.2 - Ideation](https://github.com/CountNick/frontend-data/wiki/2.2-Ideation)
+* ### [2.3 - Concept](https://github.com/CountNick/frontend-data/wiki/2.3-Concept)
 
 ## 3 - D3
 
-* ### [3.1 - Transforming data]()
+* ### [3.1 - Transforming data](https://github.com/CountNick/frontend-data/wiki/3.1-Transforming-data)
 * ### [3.2 - Exploring D3]()
 
 # Credits
