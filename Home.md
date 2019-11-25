@@ -12,8 +12,8 @@
 
 ## 3 - D3
 
-* ### [3.1 - Transforming data](https://github.com/CountNick/functional-programming/wiki/3.1-What-does-it-mean%3F)
-* ### [3.2 - Exploring D3](https://github.com/CountNick/functional-programming/wiki/3.3-Exploring-D3)
+* ### [3.1 - Transforming data]()
+* ### [3.2 - Exploring D3]()
 
 # Credits
 
