@@ -2,7 +2,7 @@
 
 ## 1 - Introduction
 
-* ### [1.1 - Debriefing](https://github.com/CountNick/functional-programming/wiki/1.1---Debriefing)
+* ### [1.1 - Debriefing](https://github.com/CountNick/frontend-data/wiki/1.1-Debriefing)
 
 ## 2 - Concept
 
