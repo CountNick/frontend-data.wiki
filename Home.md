@@ -17,6 +17,7 @@
 
 # Credits
 
-* ### [Eyob](https://github.com/EyobDejene)
-* ### [Laurens](https://github.com/razpudding)
+* ### [Eyob](https://github.com/EyobDejene), for trying to help me with d3 nest
+* ### [Laurens](https://github.com/razpudding), for trying to help me with d3 nest
+* ### [Chazz](https://github.com/Chazzers), for helping me out with d3 update 
 
