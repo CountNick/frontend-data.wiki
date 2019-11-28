@@ -43,7 +43,7 @@ After reaching my code with this code i realised this wasn't the correct update 
 
 # Reaching the same thing with update, enter and remove
 
-As i didn't really know where to start istarted out by watching [Curran's tutorial on the general update pattern](https://www.youtube.com/watch?v=IyIAR65G-GQ). I started out by making a seperate function called selectionChanged which i got from [Laurens' example](). I put the filter function inside the function. 
+As i didn't really know where to start i started out by watching [Curran's tutorial on the general update pattern](https://www.youtube.com/watch?v=IyIAR65G-GQ). I started out by making a seperate function called selectionChanged which i got from [Laurens' example](). I put the filter function inside the function. 
 
 ```javascript
 
@@ -69,8 +69,45 @@ As i didn't really know where to start istarted out by watching [Curran's tutori
         }
 ```
 
+As a lot of things i tried didn't work, i was happy that this piece of code worked. Nevertheless this also wasn't making use of the update pattern. because it was just removing all circles and appending new ones much like the code i had in the on change function first. So i tried rewriting the code this way: 
+
+```javascript
+
+        function selectionChanged() {
+            let dataFilter = result.filter(d => {return d.type == this.value})
+
+            //console.log('Data word veranderd naar: ', this.value)
+            console.log('DataFilter: ', dataFilter)
+
+            let circles = d3.select('svg').selectAll('circle')
+
+            circles.data(dataFilter).exit().remove()
+
+            circle
+            .data(dataFilter)
+            .enter()
+                .append('circle')
+                    .attr('cy', d => yScale(yValue(d)))
+                    .attr('cx', d => xScale(xValue(d)))
+                    .attr('r', 15)
+                    .style('fill', d => {return color(d.type)})
+
+        }
+```
+
+For some reason this didn't work either. My function was filtering the right data but wasn't showing the right circles on the graph: 
+![wrongcircles](https://i.imgur.com/hKgdntU.png)
+After struggling with this issue for a day and asking Robert and Eyob for help (without succes) i was left beyond frustrated. I did not get why it wasn't working the way i expected it to work. The next day i asked Chazz for some help.
+
 # After chazz helped me out:
 
+Chazz and i found out that in order to check which circles needed to get updated and which circles needed to be removed we had to put the new circles with the filtered data in a variable like so:
+
+```javascript
+const circle = g.selectAll('circle').data(dataFilter)
+```
+
+He took this piece of code out of his own program and we made it work:
 ```javascript
             circle.join(
                 enter => {                   
@@ -115,6 +152,9 @@ As i didn't really know where to start istarted out by watching [Curran's tutori
                     .style('fill', d => {return color(d.type)})
 ```
 
+# My version
+After Chazz helped me out i rewrote the function in the D3 update way: 
+
 ```javascript
 
         function selectionChanged() {
@@ -158,6 +198,7 @@ As i didn't really know where to start istarted out by watching [Curran's tutori
         }
 
 ```
+The function now checks which value is selected, if toon alles is selected it returns every object which has a type. Otherwise it checks which type matches the user selection and returns these objects in a variable called filterData. Once this is done the enter function is called on the selection that's been made with filterData. The enter function binds the filtered data to the circles. If they don't exist yet they get appended, than exit checks which circles can be re-used and keeps these circles on the chart. The unnecessary circles are removed.
 
 ```javascript
 d3.select("#selectButton").on("change", selectionChanged)
