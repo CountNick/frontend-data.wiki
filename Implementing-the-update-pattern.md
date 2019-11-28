@@ -2,6 +2,13 @@
 
 I wanted to make a filter function through a dropdown menu. In the dropdown menu the user can select a type of smoking tool he or she wants to see. When a type is selected, this is the only one that gets shown in the chart.
 
+## Table of contents
+
+* ### [_Implementation_](#Implementation)
+* ### [_Reaching the same thing with update, enter and removen_](#Reaching_the_same_thing_with_update,_enter_and_remove)
+* ### [_After chazz helped me out_](#After_chazz_helped_me_out)
+* ### [_My version_](#My_version)
+
 # Implementation
 
 I started out with all my code in my d3 on change function: 
@@ -99,7 +106,7 @@ For some reason this didn't work either. My function was filtering the right dat
 ![wrongcircles](https://i.imgur.com/hKgdntU.png)
 After struggling with this issue for a day and asking Robert and Eyob for help (without succes) i was left beyond frustrated. I did not get why it wasn't working the way i expected it to work. The next day i asked Chazz for some help.
 
-# After chazz helped me out:
+# After chazz helped me out
 
 Chazz and i found out that in order to check which circles needed to get updated and which circles needed to be removed we had to put the new circles with the filtered data in a variable like so:
 
