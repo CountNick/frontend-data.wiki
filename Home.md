@@ -14,6 +14,7 @@
 
 * ### [3.1 - Transforming data](https://github.com/CountNick/frontend-data/wiki/3.1-Transforming-data)
 * ### [3.2 - Exploring D3]()
+* ### [3.3 - Update pattern globally explained](https://github.com/CountNick/frontend-data/wiki/3.3-Update-pattern-globally-explained)
 
 # Credits
 
