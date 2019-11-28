@@ -12,7 +12,7 @@
 
 ## 3 - D3
 
-* ### [3.1 - Transforming data for a stacked bar chart](https://github.com/CountNick/frontend-data/wiki/3.1-Transforming-data)
+* ### [3.1 - Transforming data for a stacked bar chart](https://github.com/CountNick/frontend-data/wiki/3.1-Transforming-data-for-a-stacked-bar-chart)
 * ### [3.2 - Exploring D3](https://github.com/CountNick/frontend-data/wiki/3.2-Exploring-D3)
 * ### [3.3 - Update pattern globally explained](https://github.com/CountNick/frontend-data/wiki/3.3-Update-pattern-globally-explained)
 * ### [3.4 - Implementing the update pattern](https://github.com/CountNick/frontend-data/wiki/3.4-Implementing-the-update-pattern)
